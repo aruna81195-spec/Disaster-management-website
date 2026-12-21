@@ -34,5 +34,5 @@ To run the project, perform the following steps -
 + Send message to any area using it's pincode.
 
 ##### Contributors
-+ [Muskan Khajuria](https://github.com/basketcase03)
-+ [Shagun Katoch](https://github.com/shag527)
++ [Aruna](https://github.com/basketcase03)
++ [Aruna](https://github.com/shag527)
